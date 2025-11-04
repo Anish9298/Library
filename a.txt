@@ -1,0 +1,18 @@
+Name: Garv Pathak
+Roll No.: 101
+Book Name: C++ Programming
+Issue Date: 2025-11-03
+Return Date: 2025-11-10
+--------------------------
+Name: Anish Ahmad
+Roll No.: 102
+Book Name: Data Structures
+Issue Date: 2025-11-02
+Return Date: 2025-11-09
+--------------------------
+Name: Rahul Mehta
+Roll No.: 103
+Book Name: Computer Networks
+Issue Date: 2025-11-01
+Return Date: 2025-11-08
+--------------------------
